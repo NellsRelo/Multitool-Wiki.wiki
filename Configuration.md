@@ -2,7 +2,7 @@
 Now that we've installed the Multitool, we just have one more step to get it running.
 
 ## Opening the Multitool
-<img src="https://i.imgur.com/3pYfGAK.png" align="right">
+<img src="https://i.imgur.com/3pYfGAK.png">
 
 Once you've installed the Multitool, open the application by double-clicking on the file `bg3-modders-multitool.exe`. You'll be greeted with the window you see on the right:
 

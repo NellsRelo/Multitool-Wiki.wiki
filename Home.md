@@ -1,3 +1,5 @@
+This is a demo of what the finished Multitool Wiki will look like with the changes from this repo applied.
+
 Welcome to the BG3 Modder's Multitool wiki!
 <p align="center">
 <img src="https://raw.githubusercontent.com/ShinyHobo/BG3-Modders-Multitool/develop/bg3-modders-multitool/bg3-modders-multitool/icon.ico">

@@ -1,7 +1,5 @@
-# Overview
+# Contents
 - [Home](https://github.com/NellsRelo/Multitool-Wiki/wiki/Installation)
-
-# General Usage
 - [Installation](https://github.com/NellsRelo/Multitool-Wiki/wiki/Installation)
 - [Configuration](https://github.com/NellsRelo/Multitool-Wiki/wiki/Configuration)
 - [General-Usage](https://github.com/NellsRelo/Multitool-Wiki/wiki/General-Usage)

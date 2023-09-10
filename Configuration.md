@@ -10,7 +10,7 @@ Welcome to the Multitool. On the left, you can see a large blue area, where you 
 
 Speaking of Configuration, did you notice that text above the console space, `Configuration needed: missing bg3.exe`? Let's solve that problem before going forward.
 
-<br /><br /><br /><br /><br />
+<br /><br /><br />
 
 # Configuring the Multitool
 

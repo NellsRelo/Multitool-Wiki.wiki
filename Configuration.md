@@ -10,8 +10,6 @@ Welcome to the Multitool. On the left, you can see a large blue area, where you 
 
 Speaking of Configuration, did you notice that text above the console space, `Configuration needed: missing bg3.exe`? Let's solve that problem before going forward.
 
-<br />
-
 # Configuring the Multitool
 
 <img src="https://i.imgur.com/5gJAJIQ.png" align="left">
@@ -31,4 +29,4 @@ Once you've done this, the second input field should auto-fill. You're effectivl
 
 ---
 
-[<img align="left" src="https://img.shields.io/static/v1?label=Previous&message=Installation&color=blue&style=for-the-badge">](https://github.com/NellsRelo/Multitool-Wiki/wiki/Installation) [<img align="right" src="https://img.shields.io/badge/Next-General_Usage-2ea44f?style=for-the-badge">](https://github.com/NellsRelo/Multitool-Wiki/wiki/General-Usage)
+[<img align="left" src="https://img.shields.io/static/v1?label=Previous&message=Installation&color=blue&style=for-the-badge">](https://github.com/ShinyHobo/BG3-Modders-Multitool/wiki/Installation) [<img align="right" src="https://img.shields.io/badge/Next-General_Usage-2ea44f?style=for-the-badge">](https://github.com/ShinyHobo/BG3-Modders-Multitool/wiki/General-Usage)

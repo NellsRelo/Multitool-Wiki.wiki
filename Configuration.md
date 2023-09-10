@@ -29,4 +29,4 @@ Once you've done this, the second input field should auto-fill. You're effectivl
 
 ---
 
-[<img align="left" src="https://img.shields.io/static/v1?label=Previous&message=Installation&color=blue&style=for-the-badge">](https://github.com/ShinyHobo/BG3-Modders-Multitool/wiki/Installation) [<img align="right" src="https://img.shields.io/badge/Next-General_Usage-2ea44f?style=for-the-badge">](https://github.com/ShinyHobo/BG3-Modders-Multitool/wiki/General-Usage)
+[<img align="left" src="https://img.shields.io/static/v1?label=Previous&message=Installation&color=blue&style=for-the-badge">](https://github.com/NellsRelo/Multitool-Wiki/wiki/Installation) [<img align="right" src="https://img.shields.io/badge/Next-General_Usage-2ea44f?style=for-the-badge">](https://github.com/NellsRelo/Multitool-Wiki/wiki/General-Usage)

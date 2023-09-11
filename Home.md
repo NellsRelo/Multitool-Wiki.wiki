@@ -4,6 +4,7 @@ Welcome to the BG3 Modder's Multitool wiki!
 <p align="center">
 <img src="https://raw.githubusercontent.com/ShinyHobo/BG3-Modders-Multitool/develop/bg3-modders-multitool/bg3-modders-multitool/icon.ico">
 </p>
+
 # Baldur's Gate 3 Modder's Multitool
 
 The Modder's Multitool is the Swiss Army Knife of Modding utilities for Baldur's Gate 3. Aiming at making modder's live seasier, the Multitool implements a variety of automated tools to simplify the modding process: From unpacking and searching game files all the way to simplifying the packaging process and enabling more organized workspaces, if you're a modder, you need the Multitool.

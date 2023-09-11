@@ -10,6 +10,3 @@
    - [Packaging/Unpackaging Mod Files](https://github.com/NellsRelo/Multitool-Wiki/wiki/Packaging-Mod-Files)
    - [UUID Generation](https://github.com/NellsRelo/Multitool-Wiki/wiki/v4-UUID-TranslatedString-Handle-Generator)
 - [Updating the Multitool](https://github.com/NellsRelo/Multitool-Wiki/wiki/Updating)
-
-# Useful Information
-- [Anatomy of a Workspace](https://github.com/NellsRelo/Multitool-Wiki/wiki/Anatomy-of-a-Workspace)

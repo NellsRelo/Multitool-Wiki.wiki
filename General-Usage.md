@@ -25,7 +25,7 @@ The Multitool provides a handy file search function for its unpacked files, whic
 ### Packaging/Unpackaging Mod Files
 One of the more common tasks modders will use the Multitool for is packaging their mods, or unpacking `.pak` files from other mods. Both of these functions work similarly to each other. 
 
-[<img src="https://img.shields.io/badge/Check_Out-Packaging/Unpacking Mod_Files-orange?style=for-the-badge">](https://github.com/NellsRelo/Multitool-Wiki//wiki/Packaging-Files)
+[<img src="https://img.shields.io/badge/Check_Out-Packaging/Unpacking Mod_Files-orange?style=for-the-badge">](https://github.com/NellsRelo/Multitool-Wiki//wiki/Packaging-Mod-Files)
 
 ### UUID/Handle Generation
 If you're creating new Spells, Actions, Statuses, Passives, Races, or Classes, chances are, you're going to need to generate a ton of UUIDs and Localization Handles. Multitool makes this extremely easy, by having a built-in generator in the main window.

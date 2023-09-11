@@ -19,7 +19,10 @@ When the Multitool has finished Unpacking the game files, there are still files 
 The Multitool provides a handy file search function for its unpacked files, which requires indexing the Unpacked Files to be effective.
 
 [<img src="https://img.shields.io/badge/Check_Out-Indexing_and_Searching_Files-orange?style=for-the-badge">](https://github.com/NellsRelo/Multitool-Wiki//wiki/Indexing-Searching-Files)
+
 ### GameObject Explorer
+The GameObject Explorer, or GOE for short, is a useful tool that allows for quickly searching through Game Objects and their properties, as well as viewing thier models. It serves a different purpose than the index search, and both are valuable tools for any modder.
+
 [<img src="https://img.shields.io/badge/Check_Out-GameObject_Explorer-orange?style=for-the-badge">](https://github.com/NellsRelo/Multitool-Wiki//wiki/GameObject-Explorer)
 
 ### Packaging/Unpackaging Mod Files
@@ -32,6 +35,8 @@ If you're creating new Spells, Actions, Statuses, Passives, Races, or Classes, c
 
 [<img src="https://img.shields.io/badge/Check_Out-UUID/TranslatedString_Handle_Generator-orange?style=for-the-badge">](https://github.com/NellsRelo/Multitool-Wiki//wiki/v4-UUID-TranslatedString-Handle-Generator)
 
+## Additional Information on Using the Multitool
+[Padme4000](https://github.com/Padme4000) has created a mini-tutorial on [how to use this tool](https://www.youtube.com/watch?v=91jX0vYhDkg).
 
 ---
 

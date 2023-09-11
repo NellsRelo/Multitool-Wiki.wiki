@@ -2,7 +2,7 @@
 - [Home](https://github.com/NellsRelo/Multitool-Wiki/wiki/Installation)
 - [Installation](https://github.com/NellsRelo/Multitool-Wiki/wiki/Installation)
 - [Configuration](https://github.com/NellsRelo/Multitool-Wiki/wiki/Configuration)
-- [General-Usage](https://github.com/NellsRelo/Multitool-Wiki/wiki/General-Usage)
+- [General Usage](https://github.com/NellsRelo/Multitool-Wiki/wiki/General-Usage)
    - [Unpacking Game Files](https://github.com/NellsRelo/Multitool-Wiki/wiki/Unpacking-Game-Files)
    - [Decompression](https://github.com/NellsRelo/Multitool-Wiki/wiki/Decompression)
    - [Indexing and Searching](https://github.com/NellsRelo/Multitool-Wiki/wiki/Index-Search)
